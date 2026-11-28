@@ -37,7 +37,8 @@ A computational neuroscience project (working title) exploring neural simulation
 ## 📫 Let's Connect
 
 Open to ideas, collaboration, and conversations about AI and neuroscience. Feel free to reach out.
-Email: cidbobby2
+
+Email: cidbobby2@gmail.com
 ---
 
 *Building ideas into reality, one project at a time.*
