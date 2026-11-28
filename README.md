@@ -1,38 +1,43 @@
+# Hey, I'm Kevin 👋
 
+Independent developer working at the intersection of **AI and computational neuroscience**. I enjoy turning ambitious ideas into real projects and learning through experimentation.
 
-# Welcome!
- I’m an independent developer interested in building software, exploring artificial intelligence, and understanding how technology works.
+---
 
-# About Me
+## 🚀 Projects
 
-* Independent developer
-* Exploring AI and computational neuroscience
-* Interested in software engineering and creative technology
-* Always experimenting with new ideas
+### Aelira
+A local-first AI companion for macOS, built with Tauri, React, and Ollama.
 
-# Projects
+### NeuroTouch
+A computational neuroscience project (working title) exploring neural simulations and artificial sensory perception.
 
-Aelira
+---
 
-A local-first AI companion built with Tauri, React, and Ollama.
+## 🛠️ Technologies
 
-# NeuroTouch (working title)
+- Python
+- JavaScript / TypeScript
+- React
+- Tauri
+- Ollama
+- Git
 
-A computational neuroscience project exploring neural simulations and artificial sensory perception.
+---
 
-Technologies
+## 🔭 Currently Exploring
 
-* Python
-* JavaScript / TypeScript
-* React
-* Tauri
-* Git
-* Ollama
+- Artificial intelligence
+- Computational neuroscience
+- Neural simulations
+- Software engineering
 
-# Currently Exploring
+---
 
-* Artificial intelligence
-* Computational neuroscience
-* Neural simulations
-* Software architecture
-⸻
+## 📫 Let's Connect
+
+Open to ideas, collaboration, and conversations about AI and neuroscience. Feel free to reach out.
+Email: cidbobby2
+---
+
+*Building ideas into reality, one project at a time.*
