@@ -1,40 +1,38 @@
 # NeuroTouch
 
-A computational neuroscience project exploring artificial sensory perception.
+Biologically grounded computational neuroscience, built from single neurons upward.
 
-NeuroTouch is a software-only research and learning project focused on simulating biological neural activity and exploring how artificial sensory perception could work.
+NeuroTouch is a software-only research and learning project. Its long-term aim is to study how simulated neural networks process sensory, touch-like signals.
 
-The project starts with biologically inspired neuron models and aims to progressively build more complex neural networks and sensory pathways.
-
----
-
-## ✅ Current Progress
-
-- Single-neuron Hodgkin–Huxley simulation
-- Biological ion-channel and membrane-voltage modelling
-- Interactive graphical interface
-- Simulation and visualization tools
+A single-neuron model is not a model of a brain or of a touch receptor. See [`docs/equations.md`](docs/equations.md) for every simplification.
 
 ---
 
-## 🎯 Next Milestone
+## ✅ Progress
 
-**Milestone 2: Coupled-neuron layer**
+**Milestone 1: Single-neuron Hodgkin–Huxley model (complete)**
 
-The next development stage is connecting simulated neurons to explore how neural activity can interact across a network.
+- Single-compartment Hodgkin–Huxley neuron with two independent integrators
+- Spike analysis, plots, and a validation test suite
+- Neuron Laboratory, an interactive GUI for running and exploring simulations
+
+**Milestone 2: Coupled neurons (initial slice complete)**
+
+- Two Hodgkin–Huxley neurons joined by a directed, spike-triggered exponential conductance synapse
+- Model assumptions and limitations are documented in [`docs/architecture.md`](docs/architecture.md) and [`docs/equations.md`](docs/equations.md)
+
+**Milestone 3: Multi-neuron networks (initial slice complete)**
+
+- Multiple Hodgkin–Huxley cells and directed synapses on one shared time grid
+- Inputs can be broadcast to all cells or supplied per cell, and multiple synaptic currents into one cell are summed
+- Results include per-cell states, spike times, and per-edge synaptic traces
 
 ---
 
-## 🛠️ Technology
+## 🛠️ Setup
 
-- Python
-- Computational neuroscience
-- Hodgkin–Huxley model
-- Numerical simulation
-- Pytest
+Requires macOS and Python 3.11+.
 
----
-
-## 🌱 Long-Term Direction
-
-Explore how software-based neural models could represent sensory information and develop artificial sensory perception.
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
